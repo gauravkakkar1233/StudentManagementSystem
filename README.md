@@ -44,9 +44,9 @@ A comprehensive Java-based Student Management System with console interface supp
 ## Project Structure
 
 StudentManagementSystem/
-├── src/
-│   ├── models/
-│   │   ├── User.java (Abstract base class)
+├── src/\
+│   ├── models/\
+│   │   ├── User.java (Abstract base class)\
 │   │   ├── Student.java
 │   │   ├── Admin.java
 │   │   ├── Course.java
